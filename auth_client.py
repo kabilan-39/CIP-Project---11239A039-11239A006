@@ -6,7 +6,7 @@ Used by Streamlit to login and get an ID token.
 import requests
 import os
 
-FIREBASE_API_KEY = os.getenv("FIREBASE_WEB_API_KEY", "AIzaSyCrFqR9Kyv8b1Yzbhaix6FPUItdGVWLnNk")
+FIREBASE_API_KEY = os.getenv("FIREBASE_WEB_API_KEY",)
 SIGNIN_URL  = f"https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key={FIREBASE_API_KEY}"
 
 
